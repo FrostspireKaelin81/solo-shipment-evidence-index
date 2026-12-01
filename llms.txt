@@ -1,0 +1,19 @@
+# solo-shipment-evidence-index
+
+> A typed Python service that parses, chunks, embeds, and indexes shipment evidence.
+
+## What this repository proves
+
+User outcome: A focused shipment-evidence workflow with typed models and a testable chunking decision.
+Use case: logistics vector ingest
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: pdf.parse, embeddings, vector.collection.create, vector.upsert
+Runnable entry points: see README.md
+Verification sources: `tests/test_logistics_ingest.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
